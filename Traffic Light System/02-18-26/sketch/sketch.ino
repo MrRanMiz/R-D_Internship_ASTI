@@ -8,8 +8,8 @@ const int clockPin = 4;
 const int latchPin = 5;
 
 /* ---------- WiFi Credentials ---------- */
-const char* ssid = "DOST-ASTI-Guest";
-const char* password = "moving-beyond-possibilities";
+const char* ssid = "admin";
+const char* password = "asti1234";
 
 /* ---------- MQTT Settings ---------- */
 const char* mqtt_server = "192.168.91.7";
