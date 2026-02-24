@@ -12,7 +12,7 @@ const char* ssid = "admin";
 const char* password = "asti1234";
 
 /* ---------- MQTT Settings ---------- */
-const char* mqtt_server = "192.168.91.7";
+const char* mqtt_server = "10.126.99.242";
 const int mqtt_port = 1883;
 const char* mqtt_topic = "intersection/cv/loops/priority";
 
