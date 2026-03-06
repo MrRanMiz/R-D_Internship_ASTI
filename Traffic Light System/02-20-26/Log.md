@@ -7,13 +7,12 @@
 ---
 
 ## 1. Objectives for the Day
-- Breadboarding Finished
-- Simulation Improved (Traffic Lights)
+- Circuit Finished
+- Code Update (MQTT Integration)
 
 ## 2. Activities/ Tasks Completed
-- Simulation updated, implementation of interval-based cycle of Traffic Light. Implemented character input (Serial Monitor) for prioritization of two legs.
-- Creation of schematic diagram
-- Assistance in soldering
+- Code Updated (MQTT), used JSON
+- 
 
 
 ## 3. Observations/ Notes
