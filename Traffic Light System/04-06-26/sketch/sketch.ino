@@ -15,7 +15,7 @@ const byte STATES[8][4] = {
   {0b10010000,0b10010000,0b00100100,0b10010000}, // 5: C Green
   {0b10010000,0b10010000,0b01001000,0b10010000}, // 6: C Orange
   {0b10010000,0b10010000,0b10010000,0b00100100}, //7: D Green
-  {0b10010000,0b10010000,0b01001000,0b01001000} //7: D Orange
+  {0b10010000,0b10010000,0b01001000,0b01001000} //8: D Orange
 };
 
 /* State control */
@@ -59,6 +59,27 @@ void setPriority(char c) {
     currentState = 2; // B Green
     Serial.println("Priority: B");
   }
+  updateOutputs();
+  lastChangeTime = millis();
+}
+
+void nextState() {
+  currentState = (currentState + 1) % 8;
+
+  int startState;
+
+  switch (currentPriority) {
+    case 'A': startState = 0; break;
+    case 'B': startState = 2; break;
+    case 'C': startState = 4; break;
+    case 'D': startState = 6; break;
+  }
+
+  // Stay within the 2 states of the priority lane
+  if (currentState < startState || currentState > startState + 1) {
+    currentState = startState;
+  }
+
   updateOutputs();
   lastChangeTime = millis();
 }
